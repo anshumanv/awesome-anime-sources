@@ -61,6 +61,7 @@ A curated list of all things anime - streaming/downloading/reading/tracking/foru
 * [animetake.tv](https://animetake.tv)
 * [anitube.site](https://www.anitube.site/)
 * [animevibe.ru](https://animevibe.ru/)
+* * [Anime World](https://www.animeworld.stream) - Anime discovery and streaming platform featuring trending and seasonal anime, movies, detailed anime information, airing schedules, search, watchlists, and community features.
 * [chihiro-subs.com](https://chihiro-subs.com/)
 * [crunchyroll.com](https://www.crunchyroll.com/)
 * [animedubbed.me](https://animedubbed.me/)
